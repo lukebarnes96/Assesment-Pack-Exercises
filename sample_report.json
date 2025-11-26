@@ -1,0 +1,502 @@
+{
+  "business_name": "TechStart Industries",
+  "assessment_date": "2025-11-26 09:08",
+  "assessor": "Security Consultant",
+  "categories": {
+    "Network Security": 72.41,
+    "Application Security": 71.73,
+    "Access Control": 78.53,
+    "Data Protection": 70.21,
+    "Compliance & Policy": 74.12,
+    "Incident Response": 75.12,
+    "Physical Security": 74.56,
+    "Security Awareness": 77.66,
+    "Vendor Management": 64.78
+  },
+  "overall_score": 73.24,
+  "risk_level": "MEDIUM",
+  "questions": [
+    {
+      "id": "NET-001",
+      "category": "Network Security",
+      "question": "Does the organization use a properly configured firewall?",
+      "weight": 9,
+      "answer": "",
+      "score": 85,
+      "notes": "Cisco ASA firewall in place, rules reviewed quarterly",
+      "evidence": "Firewall config audit 2025-10"
+    },
+    {
+      "id": "NET-002",
+      "category": "Network Security",
+      "question": "Is network segmentation implemented (separate networks for different departments/functions)?",
+      "weight": 8,
+      "answer": "",
+      "score": 60,
+      "notes": "Partial segmentation between dev and production only",
+      "evidence": "Network diagram shows limited VLANs"
+    },
+    {
+      "id": "NET-003",
+      "category": "Network Security",
+      "question": "Are Intrusion Detection/Prevention Systems (IDS/IPS) deployed?",
+      "weight": 7,
+      "answer": "",
+      "score": 40,
+      "notes": "IDS planned but not yet deployed",
+      "evidence": "Budget approval pending"
+    },
+    {
+      "id": "NET-004",
+      "category": "Network Security",
+      "question": "Is Wi-Fi network properly secured (WPA3, hidden SSID, separate guest network)?",
+      "weight": 8,
+      "answer": "",
+      "score": 75,
+      "notes": "WPA2 in use, upgrade to WPA3 scheduled",
+      "evidence": "Wi-Fi configuration"
+    },
+    {
+      "id": "NET-005",
+      "category": "Network Security",
+      "question": "Are VPN solutions implemented for remote access?",
+      "weight": 8,
+      "answer": "",
+      "score": 90,
+      "notes": "OpenVPN with certificate authentication",
+      "evidence": "VPN logs and config"
+    },
+    {
+      "id": "NET-006",
+      "category": "Network Security",
+      "question": "Is regular network vulnerability scanning performed?",
+      "weight": 7,
+      "answer": "",
+      "score": 70,
+      "notes": "Monthly Nessus scans, quarterly penetration tests",
+      "evidence": "Last scan: 2025-11-01"
+    },
+    {
+      "id": "NET-007",
+      "category": "Network Security",
+      "question": "Are all network devices regularly patched and updated?",
+      "weight": 9,
+      "answer": "",
+      "score": 80,
+      "notes": "Automated patching for most systems, some manual",
+      "evidence": "Patch management dashboard"
+    },
+    {
+      "id": "APP-001",
+      "category": "Application Security",
+      "question": "Are all applications regularly updated and patched?",
+      "weight": 9,
+      "answer": "",
+      "score": 75,
+      "notes": "Most apps patched within 30 days",
+      "evidence": "Application inventory"
+    },
+    {
+      "id": "APP-002",
+      "category": "Application Security",
+      "question": "Is secure coding practiced (input validation, output encoding)?",
+      "weight": 8,
+      "answer": "",
+      "score": 65,
+      "notes": "Secure coding guidelines exist, not always followed",
+      "evidence": "Development standards doc"
+    },
+    {
+      "id": "APP-003",
+      "category": "Application Security",
+      "question": "Are security assessments performed on applications before deployment?",
+      "weight": 7,
+      "answer": "",
+      "score": 50,
+      "notes": "Security testing done for major releases only",
+      "evidence": "Testing procedures"
+    },
+    {
+      "id": "APP-004",
+      "category": "Application Security",
+      "question": "Is Web Application Firewall (WAF) implemented for web applications?",
+      "weight": 7,
+      "answer": "",
+      "score": 80,
+      "notes": "Cloudflare WAF protecting public web apps",
+      "evidence": "WAF logs"
+    },
+    {
+      "id": "APP-005",
+      "category": "Application Security",
+      "question": "Are API security best practices followed (authentication, rate limiting)?",
+      "weight": 8,
+      "answer": "",
+      "score": 70,
+      "notes": "API keys rotated, rate limiting implemented",
+      "evidence": "API security policy"
+    },
+    {
+      "id": "APP-006",
+      "category": "Application Security",
+      "question": "Is sensitive data encrypted in transit and at rest?",
+      "weight": 10,
+      "answer": "",
+      "score": 85,
+      "notes": "TLS 1.3 for transit, AES-256 for rest",
+      "evidence": "Encryption policy"
+    },
+    {
+      "id": "ACC-001",
+      "category": "Access Control",
+      "question": "Is Multi-Factor Authentication (MFA) enforced for all users?",
+      "weight": 10,
+      "answer": "",
+      "score": 95,
+      "notes": "MFA enforced via Microsoft Authenticator",
+      "evidence": "Azure AD configuration"
+    },
+    {
+      "id": "ACC-002",
+      "category": "Access Control",
+      "question": "Are strong password policies enforced (complexity, rotation)?",
+      "weight": 8,
+      "answer": "",
+      "score": 85,
+      "notes": "12 char min, complexity required, 90-day rotation",
+      "evidence": "Password policy doc"
+    },
+    {
+      "id": "ACC-003",
+      "category": "Access Control",
+      "question": "Is the principle of least privilege applied to user accounts?",
+      "weight": 9,
+      "answer": "",
+      "score": 75,
+      "notes": "Role-based access control implemented",
+      "evidence": "Access control matrix"
+    },
+    {
+      "id": "ACC-004",
+      "category": "Access Control",
+      "question": "Are privileged accounts properly managed and monitored?",
+      "weight": 9,
+      "answer": "",
+      "score": 80,
+      "notes": "Privileged Access Management solution deployed",
+      "evidence": "PAM logs"
+    },
+    {
+      "id": "ACC-005",
+      "category": "Access Control",
+      "question": "Is regular access review performed to remove unnecessary permissions?",
+      "weight": 7,
+      "answer": "",
+      "score": 60,
+      "notes": "Quarterly reviews conducted, some lag",
+      "evidence": "Last review: 2025-08"
+    },
+    {
+      "id": "ACC-006",
+      "category": "Access Control",
+      "question": "Are user activities logged and monitored?",
+      "weight": 8,
+      "answer": "",
+      "score": 70,
+      "notes": "SIEM collecting logs, limited analysis",
+      "evidence": "SIEM dashboard"
+    },
+    {
+      "id": "DATA-001",
+      "category": "Data Protection",
+      "question": "Is sensitive data classified and labeled?",
+      "weight": 8,
+      "answer": "",
+      "score": 55,
+      "notes": "Classification scheme defined, inconsistently applied",
+      "evidence": "Data classification policy"
+    },
+    {
+      "id": "DATA-002",
+      "category": "Data Protection",
+      "question": "Are regular backups performed and tested?",
+      "weight": 10,
+      "answer": "",
+      "score": 90,
+      "notes": "Daily backups, monthly restore tests",
+      "evidence": "Backup logs"
+    },
+    {
+      "id": "DATA-003",
+      "category": "Data Protection",
+      "question": "Is backup data stored securely offsite or in cloud?",
+      "weight": 9,
+      "answer": "",
+      "score": 85,
+      "notes": "Backups replicated to AWS S3",
+      "evidence": "Backup retention policy"
+    },
+    {
+      "id": "DATA-004",
+      "category": "Data Protection",
+      "question": "Are data retention policies defined and enforced?",
+      "weight": 6,
+      "answer": "",
+      "score": 65,
+      "notes": "Retention policy exists, enforcement manual",
+      "evidence": "Data retention schedule"
+    },
+    {
+      "id": "DATA-005",
+      "category": "Data Protection",
+      "question": "Is Data Loss Prevention (DLP) solution implemented?",
+      "weight": 7,
+      "answer": "",
+      "score": 45,
+      "notes": "DLP evaluation in progress, not deployed",
+      "evidence": "DLP vendor proposals"
+    },
+    {
+      "id": "DATA-006",
+      "category": "Data Protection",
+      "question": "Are secure data disposal procedures in place?",
+      "weight": 7,
+      "answer": "",
+      "score": 70,
+      "notes": "Secure disposal procedure for physical media",
+      "evidence": "Asset disposal policy"
+    },
+    {
+      "id": "COM-001",
+      "category": "Compliance & Policy",
+      "question": "Are information security policies documented and up to date?",
+      "weight": 8,
+      "answer": "",
+      "score": 80,
+      "notes": "Policies documented and published on intranet",
+      "evidence": "Policy library"
+    },
+    {
+      "id": "COM-002",
+      "category": "Compliance & Policy",
+      "question": "Is the organization compliant with relevant regulations (GDPR, HIPAA, PCI-DSS)?",
+      "weight": 10,
+      "answer": "",
+      "score": 75,
+      "notes": "GDPR compliant, working towards ISO 27001",
+      "evidence": "Compliance audit report"
+    },
+    {
+      "id": "COM-003",
+      "category": "Compliance & Policy",
+      "question": "Are employees trained on security policies and procedures?",
+      "weight": 8,
+      "answer": "",
+      "score": 70,
+      "notes": "Annual training mandatory, completion tracked",
+      "evidence": "Training records"
+    },
+    {
+      "id": "COM-004",
+      "category": "Compliance & Policy",
+      "question": "Is there an acceptable use policy for IT resources?",
+      "weight": 7,
+      "answer": "",
+      "score": 85,
+      "notes": "AUP signed by all employees",
+      "evidence": "Signed AUP forms"
+    },
+    {
+      "id": "COM-005",
+      "category": "Compliance & Policy",
+      "question": "Are regular compliance audits conducted?",
+      "weight": 7,
+      "answer": "",
+      "score": 60,
+      "notes": "Internal audits yearly, external every 2 years",
+      "evidence": "Audit schedule"
+    },
+    {
+      "id": "INC-001",
+      "category": "Incident Response",
+      "question": "Is an incident response plan documented and tested?",
+      "weight": 9,
+      "answer": "",
+      "score": 75,
+      "notes": "IR plan documented, annual tabletop exercises",
+      "evidence": "IR playbook v2.3"
+    },
+    {
+      "id": "INC-002",
+      "category": "Incident Response",
+      "question": "Is there a designated incident response team?",
+      "weight": 8,
+      "answer": "",
+      "score": 80,
+      "notes": "CSIRT team with defined roles",
+      "evidence": "CSIRT charter"
+    },
+    {
+      "id": "INC-003",
+      "category": "Incident Response",
+      "question": "Are security events monitored in real-time (SIEM)?",
+      "weight": 8,
+      "answer": "",
+      "score": 65,
+      "notes": "Splunk deployed, coverage incomplete",
+      "evidence": "SIEM implementation status"
+    },
+    {
+      "id": "INC-004",
+      "category": "Incident Response",
+      "question": "Is there a process for reporting security incidents?",
+      "weight": 8,
+      "answer": "",
+      "score": 85,
+      "notes": "Security hotline and email established",
+      "evidence": "Incident reporting procedure"
+    },
+    {
+      "id": "INC-005",
+      "category": "Incident Response",
+      "question": "Are post-incident reviews conducted to improve processes?",
+      "weight": 7,
+      "answer": "",
+      "score": 70,
+      "notes": "Post-mortems conducted for major incidents",
+      "evidence": "Incident review reports"
+    },
+    {
+      "id": "PHY-001",
+      "category": "Physical Security",
+      "question": "Are server rooms and data centers physically secured?",
+      "weight": 8,
+      "answer": "",
+      "score": 80,
+      "notes": "Server room with keycard access, cameras",
+      "evidence": "Physical security audit"
+    },
+    {
+      "id": "PHY-002",
+      "category": "Physical Security",
+      "question": "Is access to facilities controlled (badges, biometrics)?",
+      "weight": 7,
+      "answer": "",
+      "score": 75,
+      "notes": "Badge access for all facilities",
+      "evidence": "Access control system"
+    },
+    {
+      "id": "PHY-003",
+      "category": "Physical Security",
+      "question": "Are surveillance systems (CCTV) in place?",
+      "weight": 6,
+      "answer": "",
+      "score": 70,
+      "notes": "CCTV at entrances, 90-day retention",
+      "evidence": "CCTV system specs"
+    },
+    {
+      "id": "PHY-004",
+      "category": "Physical Security",
+      "question": "Is visitor access logged and monitored?",
+      "weight": 6,
+      "answer": "",
+      "score": 65,
+      "notes": "Visitor log maintained, not always enforced",
+      "evidence": "Visitor management procedure"
+    },
+    {
+      "id": "PHY-005",
+      "category": "Physical Security",
+      "question": "Are workstations configured to auto-lock when unattended?",
+      "weight": 7,
+      "answer": "",
+      "score": 80,
+      "notes": "5-minute auto-lock policy enforced via GPO",
+      "evidence": "Workstation security settings"
+    },
+    {
+      "id": "AWR-001",
+      "category": "Security Awareness",
+      "question": "Is regular security awareness training provided to all employees?",
+      "weight": 9,
+      "answer": "",
+      "score": 75,
+      "notes": "KnowBe4 training platform, quarterly modules",
+      "evidence": "Training completion reports"
+    },
+    {
+      "id": "AWR-002",
+      "category": "Security Awareness",
+      "question": "Are phishing simulation exercises conducted?",
+      "weight": 7,
+      "answer": "",
+      "score": 70,
+      "notes": "Monthly phishing simulations",
+      "evidence": "Phishing campaign results"
+    },
+    {
+      "id": "AWR-003",
+      "category": "Security Awareness",
+      "question": "Is there a process for employees to report suspicious activities?",
+      "weight": 8,
+      "answer": "",
+      "score": 80,
+      "notes": "Security incident reporting form available",
+      "evidence": "Reporting procedure"
+    },
+    {
+      "id": "AWR-004",
+      "category": "Security Awareness",
+      "question": "Are new employees given security training during onboarding?",
+      "weight": 8,
+      "answer": "",
+      "score": 85,
+      "notes": "Security awareness in onboarding checklist",
+      "evidence": "Onboarding program"
+    },
+    {
+      "id": "VEN-001",
+      "category": "Vendor Management",
+      "question": "Are third-party vendors assessed for security risks?",
+      "weight": 8,
+      "answer": "",
+      "score": 60,
+      "notes": "Risk assessments for major vendors only",
+      "evidence": "Vendor risk register"
+    },
+    {
+      "id": "VEN-002",
+      "category": "Vendor Management",
+      "question": "Are security requirements included in vendor contracts?",
+      "weight": 7,
+      "answer": "",
+      "score": 70,
+      "notes": "Security requirements in standard contract",
+      "evidence": "Vendor contract template"
+    },
+    {
+      "id": "VEN-003",
+      "category": "Vendor Management",
+      "question": "Is vendor access to systems monitored and limited?",
+      "weight": 8,
+      "answer": "",
+      "score": 65,
+      "notes": "Vendor access logged but not regularly reviewed",
+      "evidence": "Vendor access policy"
+    }
+  ],
+  "recommendations": [
+    "MODERATE: Network Security is adequate but can be improved (Score: 72.41/100). Continue to mature security practices.",
+    "MODERATE: Application Security is adequate but can be improved (Score: 71.73/100). Continue to mature security practices.",
+    "MODERATE: Access Control is adequate but can be improved (Score: 78.53/100). Continue to mature security practices.",
+    "MODERATE: Data Protection is adequate but can be improved (Score: 70.21/100). Continue to mature security practices.",
+    "MODERATE: Compliance & Policy is adequate but can be improved (Score: 74.12/100). Continue to mature security practices.",
+    "MODERATE: Incident Response is adequate but can be improved (Score: 75.12/100). Continue to mature security practices.",
+    "MODERATE: Physical Security is adequate but can be improved (Score: 74.56/100). Continue to mature security practices.",
+    "MODERATE: Security Awareness is adequate but can be improved (Score: 77.66/100). Continue to mature security practices.",
+    "IMPORTANT: Vendor Management needs improvement (Score: 64.78/100). Review and enhance existing controls."
+  ],
+  "critical_findings": []
+}
