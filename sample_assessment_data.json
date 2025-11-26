@@ -1,0 +1,61 @@
+{
+  "business_name": "TechStart Industries",
+  "assessor": "Security Consultant",
+  "questions": [
+    {"id": "NET-001", "score": 85, "notes": "Cisco ASA firewall in place, rules reviewed quarterly", "evidence": "Firewall config audit 2025-10"},
+    {"id": "NET-002", "score": 60, "notes": "Partial segmentation between dev and production only", "evidence": "Network diagram shows limited VLANs"},
+    {"id": "NET-003", "score": 40, "notes": "IDS planned but not yet deployed", "evidence": "Budget approval pending"},
+    {"id": "NET-004", "score": 75, "notes": "WPA2 in use, upgrade to WPA3 scheduled", "evidence": "Wi-Fi configuration"},
+    {"id": "NET-005", "score": 90, "notes": "OpenVPN with certificate authentication", "evidence": "VPN logs and config"},
+    {"id": "NET-006", "score": 70, "notes": "Monthly Nessus scans, quarterly penetration tests", "evidence": "Last scan: 2025-11-01"},
+    {"id": "NET-007", "score": 80, "notes": "Automated patching for most systems, some manual", "evidence": "Patch management dashboard"},
+
+    {"id": "APP-001", "score": 75, "notes": "Most apps patched within 30 days", "evidence": "Application inventory"},
+    {"id": "APP-002", "score": 65, "notes": "Secure coding guidelines exist, not always followed", "evidence": "Development standards doc"},
+    {"id": "APP-003", "score": 50, "notes": "Security testing done for major releases only", "evidence": "Testing procedures"},
+    {"id": "APP-004", "score": 80, "notes": "Cloudflare WAF protecting public web apps", "evidence": "WAF logs"},
+    {"id": "APP-005", "score": 70, "notes": "API keys rotated, rate limiting implemented", "evidence": "API security policy"},
+    {"id": "APP-006", "score": 85, "notes": "TLS 1.3 for transit, AES-256 for rest", "evidence": "Encryption policy"},
+
+    {"id": "ACC-001", "score": 95, "notes": "MFA enforced via Microsoft Authenticator", "evidence": "Azure AD configuration"},
+    {"id": "ACC-002", "score": 85, "notes": "12 char min, complexity required, 90-day rotation", "evidence": "Password policy doc"},
+    {"id": "ACC-003", "score": 75, "notes": "Role-based access control implemented", "evidence": "Access control matrix"},
+    {"id": "ACC-004", "score": 80, "notes": "Privileged Access Management solution deployed", "evidence": "PAM logs"},
+    {"id": "ACC-005", "score": 60, "notes": "Quarterly reviews conducted, some lag", "evidence": "Last review: 2025-08"},
+    {"id": "ACC-006", "score": 70, "notes": "SIEM collecting logs, limited analysis", "evidence": "SIEM dashboard"},
+
+    {"id": "DATA-001", "score": 55, "notes": "Classification scheme defined, inconsistently applied", "evidence": "Data classification policy"},
+    {"id": "DATA-002", "score": 90, "notes": "Daily backups, monthly restore tests", "evidence": "Backup logs"},
+    {"id": "DATA-003", "score": 85, "notes": "Backups replicated to AWS S3", "evidence": "Backup retention policy"},
+    {"id": "DATA-004", "score": 65, "notes": "Retention policy exists, enforcement manual", "evidence": "Data retention schedule"},
+    {"id": "DATA-005", "score": 45, "notes": "DLP evaluation in progress, not deployed", "evidence": "DLP vendor proposals"},
+    {"id": "DATA-006", "score": 70, "notes": "Secure disposal procedure for physical media", "evidence": "Asset disposal policy"},
+
+    {"id": "COM-001", "score": 80, "notes": "Policies documented and published on intranet", "evidence": "Policy library"},
+    {"id": "COM-002", "score": 75, "notes": "GDPR compliant, working towards ISO 27001", "evidence": "Compliance audit report"},
+    {"id": "COM-003", "score": 70, "notes": "Annual training mandatory, completion tracked", "evidence": "Training records"},
+    {"id": "COM-004", "score": 85, "notes": "AUP signed by all employees", "evidence": "Signed AUP forms"},
+    {"id": "COM-005", "score": 60, "notes": "Internal audits yearly, external every 2 years", "evidence": "Audit schedule"},
+
+    {"id": "INC-001", "score": 75, "notes": "IR plan documented, annual tabletop exercises", "evidence": "IR playbook v2.3"},
+    {"id": "INC-002", "score": 80, "notes": "CSIRT team with defined roles", "evidence": "CSIRT charter"},
+    {"id": "INC-003", "score": 65, "notes": "Splunk deployed, coverage incomplete", "evidence": "SIEM implementation status"},
+    {"id": "INC-004", "score": 85, "notes": "Security hotline and email established", "evidence": "Incident reporting procedure"},
+    {"id": "INC-005", "score": 70, "notes": "Post-mortems conducted for major incidents", "evidence": "Incident review reports"},
+
+    {"id": "PHY-001", "score": 80, "notes": "Server room with keycard access, cameras", "evidence": "Physical security audit"},
+    {"id": "PHY-002", "score": 75, "notes": "Badge access for all facilities", "evidence": "Access control system"},
+    {"id": "PHY-003", "score": 70, "notes": "CCTV at entrances, 90-day retention", "evidence": "CCTV system specs"},
+    {"id": "PHY-004", "score": 65, "notes": "Visitor log maintained, not always enforced", "evidence": "Visitor management procedure"},
+    {"id": "PHY-005", "score": 80, "notes": "5-minute auto-lock policy enforced via GPO", "evidence": "Workstation security settings"},
+
+    {"id": "AWR-001", "score": 75, "notes": "KnowBe4 training platform, quarterly modules", "evidence": "Training completion reports"},
+    {"id": "AWR-002", "score": 70, "notes": "Monthly phishing simulations", "evidence": "Phishing campaign results"},
+    {"id": "AWR-003", "score": 80, "notes": "Security incident reporting form available", "evidence": "Reporting procedure"},
+    {"id": "AWR-004", "score": 85, "notes": "Security awareness in onboarding checklist", "evidence": "Onboarding program"},
+
+    {"id": "VEN-001", "score": 60, "notes": "Risk assessments for major vendors only", "evidence": "Vendor risk register"},
+    {"id": "VEN-002", "score": 70, "notes": "Security requirements in standard contract", "evidence": "Vendor contract template"},
+    {"id": "VEN-003", "score": 65, "notes": "Vendor access logged but not regularly reviewed", "evidence": "Vendor access policy"}
+  ]
+}
